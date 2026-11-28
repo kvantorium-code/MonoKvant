@@ -2,8 +2,9 @@
 
 ## Project Context
 
-- Unity `6000.5.3f1`, Universal Render Pipeline.
-- Project name is `AngryBirds`. All game-specific content lives under `Assets/AngryBirds/`.
+- Unity version is defined in `ProjectSettings/ProjectVersion.txt`; the project uses Universal Render Pipeline.
+- Project name is `ArchitectApp`. Place new game-specific content under `Assets/ArchitectApp/`.
+- Start documentation work with `Doc/README.md` and follow `Doc/AGENTS.md`. The shared Unity baseline is `../../Docs/AI_AGENT_ARCHITECTURE_BASELINE.md`.
 - Read `Doc/Architect-baseline/README.md` before architectural changes.
 - Read `Doc/Dependency-injection/README.md` before adding or modifying dependencies.
 - Read relevant files in `Doc/Features` before changing feature behavior.
@@ -22,6 +23,7 @@
 
 ## Unity Rules
 
+- For Unity-related work, check for Unity CLI and use it when applicable. If absent, install it and set up agent skills as described in `Doc/Setup/README.md`.
 - Avoid heavy logic in `Update()`.
 - Cache component references instead of repeatedly calling `GetComponent`.
 - Prefer event-driven logic where practical.
@@ -33,7 +35,7 @@
 ## Dependency Injection
 
 - Follow `Doc/Dependency-injection/README.md`.
-- No DI framework is selected yet; wiring lives in `Assets/AngryBirds/Scripts/Infrastracture`.
+- VContainer is the workspace DI standard and the selected target; it is not installed yet. Place future wiring in `Assets/ArchitectApp/Scripts/Infrastracture`.
 - Do not create services directly inside gameplay or UI classes when they belong in DI.
 - Register project-wide services in the project-level composition root.
 - Register scene-specific dependencies in scene-level installers/scopes.
