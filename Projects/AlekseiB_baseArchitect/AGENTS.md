@@ -20,6 +20,7 @@
 - Avoid unnecessary allocations in frequently called runtime code.
 - Do not rewrite unrelated systems.
 - Do not delete or overwrite existing files and folders without checking whether they are in use.
+- Do not write code comments unless the user explicitly asks for them.
 
 ## Unity Rules
 

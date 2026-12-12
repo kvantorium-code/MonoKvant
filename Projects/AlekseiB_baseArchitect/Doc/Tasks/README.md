@@ -12,3 +12,5 @@
 
 - [Подключение VContainer](vcontainer-installation.md)
 - [Инфраструктурная основа](infrastructure-foundation.md)
+- [Сервис загрузки сцен](scene-loading-service.md)
+- [Экран главного меню](main-menu-screen.md)
