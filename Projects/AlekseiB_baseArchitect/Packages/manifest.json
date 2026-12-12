@@ -1,5 +1,7 @@
 {
   "dependencies": {
+    "com.coplaydev.unity-mcp": "https://github.com/CoplayDev/unity-mcp.git?path=/MCPForUnity#main",
+    "com.mariachodev.unity-utilities-for-vs-code": "https://github.com/AlexMariacho/unity-utilities-for-vs-code.git?path=/unity-package#207d88f250c52c7b40bc43e555a9224cfba210da",
     "jp.hadashikick.vcontainer": "https://github.com/hadashiA/VContainer.git?path=VContainer/Assets/VContainer#1.17.0",
     "com.unity.2d.animation": "13.0.2",
     "com.unity.2d.aseprite": "3.0.1",

@@ -11,3 +11,4 @@
 ## Текущие задачи
 
 - [Подключение VContainer](vcontainer-installation.md)
+- [Инфраструктурная основа](infrastructure-foundation.md)

@@ -18,7 +18,8 @@
 | --- | --- |
 | Input System | `com.unity.inputsystem` `1.17.0`, указан в манифесте и конфигурации Build Settings |
 | Unity Test Framework | `com.unity.test-framework` `1.6.0`, указан в манифесте |
-| VContainer | Целевой стандарт DI; пакет не установлен |
+| VContainer | `1.17.0`, подключён через UPM; project scope размещён в сцене `boot` |
+| MCP for Unity | `com.coplaydev.unity-mcp`, Git-зависимость; настройка клиента выполняется отдельно в редакторе |
 | Unity CLI | Инструмент для работы с Unity; проверка и установка описаны в `Setup/README.md` |
 
 Обновляйте паспорт при изменении окружения, значимых зависимостей и точек входа; не перечисляйте в нём неподтверждённые установки.
