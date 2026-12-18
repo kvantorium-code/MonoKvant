@@ -10,7 +10,7 @@
 
 ## Текущие задачи
 
-- [Подключение VContainer](vcontainer-installation.md)
+- [Подключение VContainer и UniTask](vcontainer-installation.md)
 - [Инфраструктурная основа](infrastructure-foundation.md)
 - [Сервис загрузки сцен](scene-loading-service.md)
 - [Экран главного меню](main-menu-screen.md)

@@ -18,6 +18,7 @@
 | [Настройка документации](Tasks/documentation-setup.md) | setup, документация, исходные материалы, ограничения |
 | [Настройка Unity CLI](Tasks/unity-cli-setup.md) | Unity CLI, инструменты, установка, skills |
 | [Инфраструктурная основа](Tasks/infrastructure-foundation.md) | infrastructure, boot, VContainer, scope |
+| [Подключение VContainer и UniTask](Tasks/vcontainer-installation.md) | VContainer, UniTask, UPM, Git, packages, DI, async |
 | [Сервис загрузки сцен](Tasks/scene-loading-service.md) | scenes, SceneService, SceneId, loader, UI |
 | [Экран главного меню](Tasks/main-menu-screen.md) | main menu, UI, Continue, Start Game, Settings, Exit |
 | [Результаты ревью](Reviews/README.md) | review, проверка, замечания |

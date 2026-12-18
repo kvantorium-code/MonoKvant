@@ -18,7 +18,8 @@
 | --- | --- |
 | Input System | `com.unity.inputsystem` `1.17.0`, указан в манифесте и конфигурации Build Settings |
 | Unity Test Framework | `com.unity.test-framework` `1.6.0`, указан в манифесте |
-| VContainer | `1.17.0`, подключён через UPM; project scope размещён в сцене `boot` |
+| VContainer | `jp.hadashikick.vcontainer` `1.19.0`, подключён через UPM Git-зависимость; bindings не настроены |
+| UniTask | `com.cysharp.unitask` `2.5.11`, подключён через UPM Git-зависимость |
 | MCP for Unity | `com.coplaydev.unity-mcp`, Git-зависимость; настройка клиента выполняется отдельно в редакторе |
 | Unity CLI | Инструмент для работы с Unity; проверка и установка описаны в `Setup/README.md` |
 

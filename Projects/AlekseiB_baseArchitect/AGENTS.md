@@ -36,7 +36,7 @@
 ## Dependency Injection
 
 - Follow `Doc/Dependency-injection/README.md`.
-- VContainer is the workspace DI standard and the selected target; it is not installed yet. Place future wiring in `Assets/ArchitectApp/Scripts/Infrastracture`.
+- VContainer (`jp.hadashikick.vcontainer`) and UniTask (`com.cysharp.unitask`) are installed as UPM Git packages. VContainer is the workspace DI standard; place future wiring in `Assets/ArchitectApp/Scripts/Infrastracture`.
 - Do not create services directly inside gameplay or UI classes when they belong in DI.
 - Register project-wide services in the project-level composition root.
 - Register scene-specific dependencies in scene-level installers/scopes.
