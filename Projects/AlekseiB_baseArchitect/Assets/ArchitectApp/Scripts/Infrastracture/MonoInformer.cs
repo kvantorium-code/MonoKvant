@@ -1,4 +1,5 @@
 ﻿using UnityEngine;
+using VContainer;
 
 namespace ArchitectApp.Infrastracture
 {
@@ -6,17 +7,14 @@ namespace ArchitectApp.Infrastracture
     {
         private InformationService _service;
         
-        private void MonoConstruct()
+        [Inject]
+        private void MonoConstruct(InformationService service)
         {
-            _service = ServiceLocator.Resolve<InformationService>();
+            _service = service;
         }
 
         private void Start()
         {
-            //need rework
-            MonoConstruct();
-            
-            
             _service.PublishMessage("Start game");
         }
     }
