@@ -22,8 +22,9 @@ namespace ArchitectApp.Infrastracture
         {
             _sceneService = new SceneService();
             ServiceLocator.Register<SceneService>(_sceneService);
+            ServiceLocator.Register<InformationService>(new InformationService());
         }
-
+        
         private void StartGame()
         {
             _sceneService.LoadAsync(SceneId.MainMenu);
