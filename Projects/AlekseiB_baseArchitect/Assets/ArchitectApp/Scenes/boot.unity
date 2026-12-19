@@ -197,6 +197,7 @@ MonoBehaviour:
   autoRun: 1
   autoInjectGameObjects:
   - {fileID: 1528782411}
+  _defaultPlayerData: {fileID: 11400000, guid: 43daddfb8cade014997b19a58a289758, type: 2}
 --- !u!4 &1737242967
 Transform:
   m_ObjectHideFlags: 0

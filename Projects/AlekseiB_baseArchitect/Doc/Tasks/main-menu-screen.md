@@ -16,6 +16,8 @@
 - Четыре кнопки переданы во view через `[SerializeField]`; подписка на `Button.onClick` выполняется в `Awake`, отписка — в `OnDestroy`.
 - View публикует события `ContinueRequested`, `StartGameRequested`, `SettingsRequested`, `ExitRequested`. Обработчик `Exit` дополнительно вызывает `Application.Quit()`.
 - На сцене `main_menu` созданы камера, `EventSystem`, `Canvas` со Scalable-режимом 1920×1080, фон, заголовок, панель и четыре кнопки с вертикальной навигацией.
+- В левом верхнем углу `Canvas` добавлена панель `PlayerInfoPanel` с текстами имени, денег, уровня и опыта; ссылки переданы во view через `[SerializeField]`.
+- `MainMenuView.SetPlayerProfile(PlayerProfileData)` обновляет тексты панели переданными данными профиля; при `null` отображение не меняется.
 
 ## Проверка и ограничения
 
